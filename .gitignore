@@ -1,0 +1,9 @@
+# Large binary files (exceed GitHub's 100 MB file limit)
+*.blend
+*.blend1
+*.mp4
+
+# macOS / Python clutter
+.DS_Store
+__pycache__/
+*.py[cod]

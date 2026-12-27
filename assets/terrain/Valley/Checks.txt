@@ -1,0 +1,30 @@
+PAD -27 21 0.0 set()
+PAD -35 0 0.0 set()
+PAD -58 21 0.0 set()
+PAD -75 -20 0.0 set()
+PAD 51 22 0.0 set()
+PAD 63 -24 0.0 set()
+PAD 22 47 0.0 set()
+PAD -23 48 0.0 set()
+PAD 31 1 0.0 set()
+PAD -103 67 0.001 set()
+PAD 94 58 0.0 set()
+Corridor 1 108.0 m, steepest sampled grade 4.4 %, rocks 0
+Corridor 2 126.7 m, steepest sampled grade 25.8 %, rocks 0
+Corridor 3 222.0 m, steepest sampled grade 23.4 %, rocks 0
+Corridor 4 142.9 m, steepest sampled grade 5.2 %, rocks 0
+Corridor 5 104.2 m, steepest sampled grade 26.7 %, rocks 0
+Corridor 6 320.5 m, steepest sampled grade 23.2 %, rocks 0
+Corridor 7 155.8 m, steepest sampled grade 25.8 %, rocks 0
+Corridor 8 126.8 m, steepest sampled grade 18.1 %, rocks 0
+Corridor 9 326.6 m, steepest sampled grade 3.8 %, rocks 0
+Total corridor length 1633.5 m, interfering rocks []
+PACKED [('Basin', 1368494), ('Valley', 913666)]
+Valley crossing 552 379
+Valley west house 326 259
+Valley bottom of falls 507 320
+Valley east crest 711 67
+Basin crossing 660 411
+Basin west house 275 102
+Basin bottom of falls 586 166
+Basin east crest 1248 -475

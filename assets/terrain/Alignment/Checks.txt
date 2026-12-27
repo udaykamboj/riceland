@@ -1,0 +1,92 @@
+rim 370 170 171 1 Rice valley  |  select for shape keys (-34.7, 93.9, 21.0)
+rim 417 153 155 2 Rice valley  |  select for shape keys (-15.8, 34.5, 23.1)
+rim 458 149 148 -1 Rice valley  |  select for shape keys (-9.3, 31.9, 24.0)
+rim 497 146 145 -1 Rice valley  |  select for shape keys (-3.3, 34.8, 24.6)
+rim 538 149 147 -2 Rice valley  |  select for shape keys (9.5, 77.7, 26.7)
+rim 568 148 147 -1 Rim.002 (7.8, 34.2, 24.2)
+rim 599 118 118 0 Rice valley  |  select for shape keys (11.3, 29.9, 28.2)
+rim 627 75 76 1 Rice valley  |  select for shape keys (15.9, 32.5, 34.6)
+rim 657 59 60 1 Rice valley  |  select for shape keys (20.8, 34.1, 37.1)
+rim 696 63 63 0 Rice valley  |  select for shape keys (26.3, 33.1, 36.4)
+rim 722 71 71 0 Rice valley  |  select for shape keys (30.5, 33.5, 35.5)
+rim 757 79 78 -1 Rim.005 (31.1, 25.2, 32.8)
+rim 780 90 90 0 Rice valley  |  select for shape keys (36.1, 28.0, 31.7)
+rim 803 115 111 -4 Rice valley  |  select for shape keys (39.8, 28.2, 28.9)
+Skyline mean absolute offset 1.12 px  n 14   max 3.79
+bank 139 557 610 [0, 0]
+bank 159 565 631 [0, 0]
+bank 185 579 655 [0, 0]
+bank 205 587 697 [-1, 0]
+bank 230 601 746 [0, 0]
+bank 254 595 768 [0, 0]
+bank 279 586 788 [0, 0]
+bank 310 613 781 [0, 0]
+bank 335 584 781 [-1, 0]
+bank 359 553 788 [0, -1]
+bank 389 550 778 [1, 0]
+bank 416 559 758 [0, 0]
+bank 452 554 752 [-1, 0]
+bank 485 566 725 [-1, 0]
+Banks mean absolute offset 0.3 px  n 28   max 0.96
+field (238, 466) 0.7 1.4
+field (368, 338) 0.9 1.6
+field (434, 475) 0.7 1.3
+field (194, 309) 0.9 1.8
+field (270, 284) 0.6 1.5
+field (285, 263) 1.1 1.9
+field (388, 271) 0.7 1.6
+residual 449 195 2.37 [450.65691501 198.12509514]
+field (293, 238) 1.2 3.5
+field (516, 274) 0.7 1.0
+field (542, 226) 0.7 1.0
+field (345, 216) 0.6 0.9
+field (550, 309) 0.5 0.7
+field (797, 450) 1.0 2.3
+residual 898 438 1.6 [899.15224671 431.0821043 ]
+residual 826 413 1.6 [824.83097613 419.06295782]
+field (815, 335) 2.9 7.0
+residual 915 301 2.32 [913.30284297 304.04167062]
+field (805, 281) 1.4 3.5
+residual 857 217 3.3 [853.06858778 218.83923143]
+residual 926 286 3.3 [925.7018888  282.88048133]
+field (760, 211) 1.9 4.3
+field (844, 184) 1.4 2.1
+field (702, 129) 1.1 2.9
+field (717, 112) 0.8 1.2
+residual 843 140 6.4 [843.40728879 143.60552061]
+field (791, 101) 1.5 3.6
+field (826, 148) 0.6 0.7
+residual 927 455 2.55 [930.29168487 453.59161634]
+field (957, 389) 3.6 3.6
+field (836, 508) 0.7 0.7
+Plot edges mean absolute offset 1.09 px  n 118   max 7.01
+PAD -27 21 0.0 set()
+PAD -35 0 0.0 set()
+PAD -58 21 0.0 set()
+PAD -75 -20 0.0 set()
+PAD 51 22 0.0 set()
+PAD 63 -24 0.0 set()
+PAD 22 47 0.0 set()
+PAD -23 48 0.0 set()
+PAD 31 1 0.0 set()
+PAD -103 67 0.001 set()
+PAD 94 58 0.0 set()
+Corridor 1 115.1 m, steepest sampled grade 4.1 %, rocks 0
+Corridor 2 126.7 m, steepest sampled grade 25.8 %, rocks 0
+Corridor 3 222.0 m, steepest sampled grade 23.4 %, rocks 0
+Corridor 4 142.9 m, steepest sampled grade 5.2 %, rocks 0
+Corridor 5 106.4 m, steepest sampled grade 27.2 %, rocks 0
+Corridor 6 320.5 m, steepest sampled grade 23.2 %, rocks 0
+Corridor 7 155.8 m, steepest sampled grade 25.8 %, rocks 0
+Corridor 8 266.4 m, steepest sampled grade 7.7 %, rocks 0
+Corridor 9 326.6 m, steepest sampled grade 0.4 %, rocks 0
+Total corridor length 1782.4 m, interfering rocks []
+PACKED [('Basin', 1368494), ('Valley', 913666)]
+Valley crossing 552 379
+Valley west house 326 259
+Valley bottom of falls 505 314
+Valley east crest 711 67
+Basin crossing 660 411
+Basin west house 275 102
+Basin bottom of falls 583 143
+Basin east crest 1248 -475

@@ -1,0 +1,309 @@
+{
+  "source_blend": "/Users/udaykamboj/Documents/ChatGPT/Game/assets/terrain/Mountain Region/Rice Land - Mountain Region.blend",
+  "world_machine_edition_note": "World Machine Basic 4.0.70 caps each build at 1025x1025, GUI-only (no .tms CLI execution), non-commercial license.",
+  "row_zero": "north (+Y)",
+  "height_unit": "1 Blender unit = 1 meter",
+  "mask_convention": "white (1.0) = edit/erode in World Machine, black (0.0) = keep locked",
+  "tiles": {
+    "01_Regional_4800m": {
+      "purpose": "Rebuild ALL outer mountain chains, ridges, valleys, drainage, talus, and natural lakes around the locked inner ravine.",
+      "resolution": [
+        1025,
+        1025
+      ],
+      "extent_m": [
+        4800.0,
+        4800.0
+      ],
+      "meters_per_sample": 4.6875,
+      "samples_per_3m": 0.6,
+      "blender_xyz_min": [
+        -2400.0,
+        -2400.0,
+        -76.0
+      ],
+      "blender_xyz_max": [
+        2400.0,
+        2400.0,
+        1027.0
+      ],
+      "actual_z_range_m": [
+        -74.41,
+        1025.76
+      ],
+      "world_machine_file_input": {
+        "file": "01_Regional_4800m_height.png",
+        "interpret_as": "16-bit PNG, Linear / Non-Color",
+        "scale_x_m": 4800.0,
+        "scale_y_m": 4800.0,
+        "base_elevation_m": 0.0,
+        "elevation_span_m": 1103.0,
+        "blender_z_offset_on_reimport_m": -76.0
+      },
+      "edit_mask_file": "01_Regional_4800m_edit_mask.png",
+      "preview_file": "01_Regional_4800m_preview.png"
+    },
+    "02_InnerValley_1152m": {
+      "purpose": "Add rock strata, gullies, weathering, and hillside micro-topography while keeping rice terraces, 11 building pads, paths, and riverbed locked.",
+      "resolution": [
+        1025,
+        1025
+      ],
+      "extent_m": [
+        1152.0,
+        1152.0
+      ],
+      "meters_per_sample": 1.125,
+      "samples_per_3m": 2.7,
+      "blender_xyz_min": [
+        -576.0,
+        -576.0,
+        -40.0
+      ],
+      "blender_xyz_max": [
+        576.0,
+        576.0,
+        153.0
+      ],
+      "actual_z_range_m": [
+        -38.87,
+        151.55
+      ],
+      "world_machine_file_input": {
+        "file": "02_InnerValley_1152m_height.png",
+        "interpret_as": "16-bit PNG, Linear / Non-Color",
+        "scale_x_m": 1152.0,
+        "scale_y_m": 1152.0,
+        "base_elevation_m": 0.0,
+        "elevation_span_m": 193.0,
+        "blender_z_offset_on_reimport_m": -40.0
+      },
+      "edit_mask_file": "02_InnerValley_1152m_edit_mask.png",
+      "preview_file": "02_InnerValley_1152m_preview.png"
+    },
+    "03_RavineCore_128m": {
+      "purpose": "High-res hero ravine build (12.5 cm/sample): carve cliff chutes, stepped limestone ledges, wet flow streaks, and bank detail.",
+      "resolution": [
+        1025,
+        1025
+      ],
+      "extent_m": [
+        128.0,
+        128.0
+      ],
+      "meters_per_sample": 0.125,
+      "samples_per_3m": 24.0,
+      "blender_xyz_min": [
+        -85.0,
+        -34.0,
+        -13.0
+      ],
+      "blender_xyz_max": [
+        43.0,
+        94.0,
+        99.0
+      ],
+      "actual_z_range_m": [
+        -11.94,
+        97.92
+      ],
+      "world_machine_file_input": {
+        "file": "03_RavineCore_128m_height.png",
+        "interpret_as": "16-bit PNG, Linear / Non-Color",
+        "scale_x_m": 128.0,
+        "scale_y_m": 128.0,
+        "base_elevation_m": 0.0,
+        "elevation_span_m": 112.0,
+        "blender_z_offset_on_reimport_m": -13.0
+      },
+      "edit_mask_file": "03_RavineCore_128m_edit_mask.png",
+      "preview_file": "03_RavineCore_128m_preview.png"
+    },
+    "04_GlacialShore_128m": {
+      "purpose": "Close-range glacial lake shore (12.5 cm/sample): replace flat shore with rocky outcrops, beach ridges, gullies, and wet scree (source facets smoothed).",
+      "resolution": [
+        1025,
+        1025
+      ],
+      "extent_m": [
+        128.0,
+        128.0
+      ],
+      "meters_per_sample": 0.125,
+      "samples_per_3m": 24.0,
+      "blender_xyz_min": [
+        -758.0,
+        -1060.0,
+        57.0
+      ],
+      "blender_xyz_max": [
+        -630.0,
+        -932.0,
+        102.0
+      ],
+      "actual_z_range_m": [
+        58.03,
+        100.62
+      ],
+      "world_machine_file_input": {
+        "file": "04_GlacialShore_128m_height.png",
+        "interpret_as": "16-bit PNG, Linear / Non-Color",
+        "scale_x_m": 128.0,
+        "scale_y_m": 128.0,
+        "base_elevation_m": 0.0,
+        "elevation_span_m": 45.0,
+        "blender_z_offset_on_reimport_m": 57.0
+      },
+      "edit_mask_file": "04_GlacialShore_128m_edit_mask.png",
+      "preview_file": "04_GlacialShore_128m_preview.png"
+    },
+    "05_MicroGround_32m": {
+      "purpose": "Human-scale 32 m micro-relief patch on an open walkable hillside west of the terraces (3.1 cm/sample = 96x96 samples per 3 m!): add pebbles, root mounds, mini-ledges, ruts, and rock steps.",
+      "resolution": [
+        1025,
+        1025
+      ],
+      "extent_m": [
+        32.0,
+        32.0
+      ],
+      "meters_per_sample": 0.03125,
+      "samples_per_3m": 96.0,
+      "blender_xyz_min": [
+        -162.0,
+        -96.0,
+        28.0
+      ],
+      "blender_xyz_max": [
+        -130.0,
+        -64.0,
+        59.0
+      ],
+      "actual_z_range_m": [
+        29.5,
+        57.63
+      ],
+      "world_machine_file_input": {
+        "file": "05_MicroGround_32m_height.png",
+        "interpret_as": "16-bit PNG, Linear / Non-Color",
+        "scale_x_m": 32.0,
+        "scale_y_m": 32.0,
+        "base_elevation_m": 0.0,
+        "elevation_span_m": 31.0,
+        "blender_z_offset_on_reimport_m": 28.0
+      },
+      "edit_mask_file": "05_MicroGround_32m_edit_mask.png",
+      "preview_file": "05_MicroGround_32m_preview.png"
+    }
+  },
+  "lakes_in_scene": [
+    {
+      "name": "West glacial lake",
+      "water_z_m": 61.65,
+      "center_xy": [
+        -1040.0,
+        -1035.0
+      ],
+      "span_xy": [
+        752.2,
+        865.7
+      ]
+    },
+    {
+      "name": "Moraine pond",
+      "water_z_m": 80.65,
+      "center_xy": [
+        -665.0,
+        -885.0
+      ],
+      "span_xy": [
+        259.4,
+        324.5
+      ]
+    },
+    {
+      "name": "South tarn",
+      "water_z_m": 112.65,
+      "center_xy": [
+        -515.0,
+        -1285.0
+      ],
+      "span_xy": [
+        293.7,
+        347.6
+      ]
+    },
+    {
+      "name": "East high lake",
+      "water_z_m": 147.65,
+      "center_xy": [
+        1243.0,
+        -798.0
+      ],
+      "span_xy": [
+        512.5,
+        604.9
+      ]
+    },
+    {
+      "name": "East tarn",
+      "water_z_m": 110.65,
+      "center_xy": [
+        921.0,
+        -1028.0
+      ],
+      "span_xy": [
+        247.0,
+        292.6
+      ]
+    },
+    {
+      "name": "East kettle pond",
+      "water_z_m": 93.65,
+      "center_xy": [
+        841.0,
+        -722.0
+      ],
+      "span_xy": [
+        160.7,
+        181.7
+      ]
+    },
+    {
+      "name": "North lake",
+      "water_z_m": 90.65,
+      "center_xy": [
+        124.0,
+        1330.0
+      ],
+      "span_xy": [
+        658.0,
+        792.4
+      ]
+    },
+    {
+      "name": "North tarn",
+      "water_z_m": 107.65,
+      "center_xy": [
+        438.0,
+        1113.0
+      ],
+      "span_xy": [
+        251.7,
+        318.4
+      ]
+    },
+    {
+      "name": "West kettle pond",
+      "water_z_m": 102.65,
+      "center_xy": [
+        -903.0,
+        823.0
+      ],
+      "span_xy": [
+        262.2,
+        345.8
+      ]
+    }
+  ]
+}

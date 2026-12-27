@@ -1,0 +1,28 @@
+{
+  "dimensions_m": [
+    128,
+    128
+  ],
+  "resolution": [
+    1025,
+    1025
+  ],
+  "blender_xy_bounds_m": [
+    -85,
+    -34,
+    43,
+    94
+  ],
+  "blender_z_bounds_m": [
+    -13.0,
+    100.0
+  ],
+  "world_machine_elevation_span_m": [
+    0,
+    113.0
+  ],
+  "blender_z_offset_on_return_m": -13.0,
+  "row_order": "north to south",
+  "height_unit": "one Blender unit per metre",
+  "erosion_mask": "white permits erosion; black protects existing features and tile edges"
+}
